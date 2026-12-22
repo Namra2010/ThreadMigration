@@ -1,0 +1,6 @@
+machine1
+Bar: Value of A = 1
+machine1
+Bar: Value of A = 2
+machine1
+Bar: Value of A = 3

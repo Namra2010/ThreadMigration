@@ -1,0 +1,3 @@
+Child2: Migrated
+Expecting to receive 15 bytes
+Message received from client: Hello, server!.

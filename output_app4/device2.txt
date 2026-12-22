@@ -1,0 +1,5 @@
+machine2
+Bar: Value of A = 4
+machine2
+Bar: Value of A = 5
+machine2

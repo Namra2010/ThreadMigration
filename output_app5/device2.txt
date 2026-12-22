@@ -1,0 +1,4 @@
+Child1: Migrated
+Connecting to server: machine3
+Expecting to receive 15 bytes
+Message received from server: Ifmmp-!tfswfs".

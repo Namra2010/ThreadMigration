@@ -1,0 +1,9 @@
+Bar: Exit Value of A = 5
+machine3
+Bar: Exit Value of A = 4
+machine3
+Bar: Exit Value of A = 3
+machine3
+Bar: Exit Value of A = 2
+machine3
+Bar: Exit Value of A = 1
